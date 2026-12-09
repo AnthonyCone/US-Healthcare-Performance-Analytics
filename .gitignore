@@ -1,0 +1,23 @@
+# Python environment and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local datasets and generated database (retain locally)
+/data/*.csv
+/data/cleaned/
+/sql/*.db
+/sql/*.db-journal
+/sql/*.db-wal
+/sql/*.db-shm
+
+# Power BI desktop temporary and local settings
+*.pbix.tmp
+*.pbi/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
